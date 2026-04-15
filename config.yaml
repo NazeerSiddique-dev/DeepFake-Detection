@@ -1,0 +1,36 @@
+seed: 42
+
+dataset:
+  root: "../dataset"
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+
+image:
+  width: 224
+  height: 224
+
+training:
+  batch_size: 32
+  epochs: 30
+  learning_rate: 0.0001
+  early_stop_patience: 7
+  reduce_lr_patience: 4
+
+model:
+  rgb_feature_dim: 128
+  fft_feature_dim: 128
+  noise_feature_dim: 128
+  fusion_dim: 128
+  dropout: 0.30
+
+fft:
+  use_grayscale: true
+  log_scale: true
+
+noise:
+  gaussian_kernel_size: 5
+  sigma: 1.0
+
+inference:
+  threshold: 0.50

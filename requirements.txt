@@ -1,0 +1,11 @@
+tensorflow>=2.13.0
+numpy
+pandas
+scikit-learn
+opencv-python-headless
+Pillow
+matplotlib
+seaborn
+PyYAML
+jupyter
+tqdm

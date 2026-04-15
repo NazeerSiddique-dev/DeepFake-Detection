@@ -1,0 +1,4 @@
+accuracy,precision,recall,f1,auc,n_samples,source
+0.997,1.0,0.997,0.9984977466199298,,3000,fake_diffusion
+0.969,0.0,0.0,0.0,,3000,real
+0.984,0.9699029126213592,0.999,0.9842364532019704,0.999787,2000,val_real_vs_gan

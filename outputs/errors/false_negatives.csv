@@ -1,0 +1,10 @@
+path,true_label,pred_label,p_fake,correct,source
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/woman_0654.jpg,1.0,0,0.1551783,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/woman_0796.jpg,1.0,0,0.007958862,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/man_0730.jpg,1.0,0,1.0114198e-06,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/woman_0704.jpg,1.0,0,0.39317504,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/woman_1408.jpg,1.0,0,0.053144183,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/man_1254.jpg,1.0,0,0.00069381204,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/man_0367.jpg,1.0,0,0.0038636606,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/man_0477.jpg,1.0,0,6.0744815e-06,False,fake_diffusion
+/kaggle/input/datasets/nazeerahmadsiddique/face-fake-real/dataset/test/fake_diffusion/man_0916.jpg,1.0,0,0.34248185,False,fake_diffusion
